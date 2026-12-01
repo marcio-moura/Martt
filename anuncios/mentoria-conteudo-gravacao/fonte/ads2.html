@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Manrope,sans-serif;color:#242522}
+.c{position:relative;overflow:hidden;background:#F8F7F2;margin-bottom:40px}
+.feed{width:1080px;height:1350px}.story{width:1080px;height:1920px}
+h1{font-family:'Plus Jakarta Sans';letter-spacing:-.02em;font-weight:800}
+.brand{font-family:'Plus Jakarta Sans';font-weight:800;font-size:34px;display:flex;align-items:center;gap:14px}
+.brand i{width:44px;height:14px;background:#8FB5A3;display:inline-block}
+em{font-style:normal;color:#8FB5A3}
+.tag{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:#8FB5A3}
+.tag i{width:26px;height:9px;background:#8FB5A3;display:inline-block}
+.cta{display:inline-block;background:#8FB5A3;color:#242522;font-weight:700;font-size:34px;padding:26px 46px;border-radius:999px}
+.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;object-fit:cover;border-radius:20px}
+ul{list-style:none}li{display:flex;gap:18px;align-items:flex-start;font-size:33px;line-height:1.3;margin-bottom:22px;font-weight:600}
+li b{flex:0 0 40px;height:40px;border-radius:50%;background:#8FB5A3;color:#242522;display:grid;place-items:center;font-size:24px;margin-top:2px}
+.dark{color:#F8F7F2}
+</style></head><body>
+
+<!-- 1 GANCHO -->
+<div class="c feed dark" id="f1">
+ <img class="full" src="eu-andando.jpg" style="object-position:50% 62%">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,37,34,.55) 0%,rgba(36,37,34,0) 22%,rgba(36,37,34,0) 48%,rgba(36,37,34,.88) 72%,#242522 100%)"></div>
+ <div class="brand" style="position:absolute;left:70px;top:70px"><i></i>Martt Co.</div>
+ <div style="position:absolute;left:70px;right:70px;bottom:70px">
+  <h1 style="font-size:88px;line-height:1.03">Você trava na frente da câmera?<br><em>Eu te dirijo.</em></h1>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:40px">
+   <div class="tag"><i></i>Mentoria de conteúdo e gravação</div>
+   <div style="font-size:30px;font-weight:700">Arraste →</div>
+  </div>
+ </div>
+</div>
+
+<!-- 2 OFERTA -->
+<div class="c feed dark" id="f2" style="background:#242522">
+ <img class="ph" src="eu-lago.jpg" style="right:0;top:0;width:470px;height:1350px;border-radius:0;object-position:58% 40%">
+ <div style="position:absolute;right:0;top:0;width:470px;height:1350px;background:linear-gradient(90deg,#242522 0%,rgba(36,37,34,0) 30%)"></div>
+ <div style="position:absolute;left:70px;top:70px;width:540px">
+  <div class="brand"><i></i>Martt Co.</div>
+  <div class="tag" style="margin-top:60px"><i></i>O que você recebe na mentoria</div>
+  <ul style="margin-top:34px">
+   <li><b>1</b>Diagnóstico do seu perfil e do seu público</li>
+   <li><b>2</b>Linha editorial e ideias de conteúdo para o mês</li>
+   <li><b>3</b>Roteiros prontos, com gancho e chamada</li>
+   <li><b>4</b>Direção na gravação: postura, fala, luz e enquadramento</li>
+   <li><b>5</b>Orientação de edição e de postagem</li>
+  </ul>
+ </div>
+ <div style="position:absolute;left:70px;bottom:70px;width:560px">
+  <div style="font-size:28px;color:#B9B6AC">Investimento</div>
+  <div style="font-family:'Plus Jakarta Sans';font-weight:800;font-size:120px;line-height:1;margin:6px 0 34px">R$ 600</div>
+  <div class="cta">Chamar no WhatsApp</div>
+ </div>
+</div>
+
+<!-- 3 PROVA -->
+<div class="c feed" id="f3">
+ <div style="position:absolute;left:70px;top:70px;right:70px">
+  <div class="brand"><i style="background:#6F9885"></i>Martt Co.</div>
+  <h1 style="font-size:70px;line-height:1.06;margin-top:44px">Quem já gravou<br>com a <span style="color:#6F9885">Martt</span></h1>
+ </div>
+ <img class="ph" src="advocacia.jpg" style="left:70px;top:380px;width:300px;height:533px">
+ <img class="ph" src="odontologia.jpg" style="left:390px;top:380px;width:300px;height:533px">
+ <img class="ph" src="cosmeticos.jpg" style="left:710px;top:380px;width:300px;height:533px">
+ <div style="position:absolute;left:70px;top:935px;right:70px;display:flex;justify-content:space-between;font-weight:700;font-size:26px;color:#8D8B82;text-align:center"><span style="width:300px">Advocacia</span><span style="width:300px">Odontologia</span><span style="width:300px">Cosméticos</span></div>
+ <div style="position:absolute;left:70px;right:70px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end">
+  <div style="font-size:34px;line-height:1.3;font-weight:600;max-width:520px">Agora é a sua vez.<br><span style="color:#6F9885">R$ 600</span> de mentoria, do roteiro ao post.</div>
+  <div class="cta" style="background:#242522;color:#F8F7F2">Quero o meu</div>
+ </div>
+</div>
+
+<!-- STORY -->
+<div class="c story dark" id="s1">
+ <img class="full" src="eu-olhando.jpg" style="object-position:50% 50%">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,37,34,.5) 0%,rgba(36,37,34,0) 22%,rgba(36,37,34,0) 50%,rgba(36,37,34,.9) 68%,#242522 100%)"></div>
+ <div class="brand" style="position:absolute;left:70px;top:250px"><i></i>Martt Co.</div>
+ <div style="position:absolute;left:70px;right:70px;bottom:300px">
+  <h1 style="font-size:96px;line-height:1.03">Pare de gravar<br><em>no improviso.</em></h1>
+  <div style="font-size:38px;margin-top:28px;line-height:1.35">Eu monto o roteiro e dirijo a sua gravação, do primeiro take ao post. Mentoria completa por <b>R$ 600</b>.</div>
+ </div>
+ <div style="position:absolute;left:70px;bottom:170px"><div class="cta">Toque e fale comigo</div></div>
+</div>
+</body></html>
