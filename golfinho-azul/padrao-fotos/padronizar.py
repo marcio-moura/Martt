@@ -82,7 +82,7 @@ def colorir(im):
     return Image.fromarray((np.clip(a, 0, 1) * 255 + 0.5).astype(np.uint8))
 
 
-def com_logo(im, logo_path, largura=150, margem=64):
+def com_logo(im, logo_path, largura=200, margem=70):
     """Logo no canto superior esquerdo, com sombra suave para ler em qualquer foto."""
     lg = Image.open(logo_path).convert("RGBA")
     h = int(lg.height * largura / lg.width)
@@ -90,6 +90,17 @@ def com_logo(im, logo_path, largura=150, margem=64):
     sombra = Image.new("RGBA", lg.size, (0, 0, 0, 0))
     sombra.putalpha(lg.getchannel("A").point(lambda v: int(v * 0.35)))
     sombra = sombra.filter(ImageFilter.GaussianBlur(10))
+    # Fundo claro atrás da logo? escurece o canto de leve (degradê redondo) só o necessário.
+    a = np.asarray(im.convert("RGB")).astype(np.float32) / 255.0
+    zona = _lum(a[margem:margem + h, margem:margem + largura]).mean()
+    forca = float(np.clip((zona - 0.35) / 0.45, 0, 1)) * 0.55
+    if forca > 0:
+        yy, xx = np.mgrid[0:im.height, 0:im.width]
+        cx, cy = margem + largura / 2, margem + h / 2
+        d = np.sqrt(((xx - cx) / (largura * 1.6)) ** 2 + ((yy - cy) / (h * 2.2)) ** 2)
+        sh = np.clip(1 - d, 0, 1) ** 1.6 * forca
+        a = a * (1 - sh[..., None])
+        im = Image.fromarray((np.clip(a, 0, 1) * 255 + 0.5).astype(np.uint8))
     base = im.convert("RGBA")
     base.alpha_composite(sombra, (margem, margem + 3))
     base.alpha_composite(lg, (margem, margem))
