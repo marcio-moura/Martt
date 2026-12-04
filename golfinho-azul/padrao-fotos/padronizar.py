@@ -55,8 +55,12 @@ def colorir(im):
 
     # 2) Exposição igual em todas: leva a mediana de luz para ~0.53 (mais clara).
     med_l = float(np.median(_lum(a)))
-    gama = np.clip(np.log(0.53) / np.log(max(min(med_l, 0.95), 0.05)), 0.7, 1.45)
+    gama = np.clip(np.log(0.53) / np.log(max(min(med_l, 0.95), 0.05)), 0.5, 1.45)
     a = a ** gama
+    # Fotos escuras: além do gama, abre as sombras com suavidade (sem lavar o preto).
+    if med_l < 0.35:
+        k = (0.35 - med_l) / 0.35 * 0.5
+        a = a + k * a * (1 - a) ** 2
 
     # 3) Curva de cinema: S nos tons médios, pretos abertos (fosco) e
     #    altas luzes que "deitam" suave, sem estourar.
