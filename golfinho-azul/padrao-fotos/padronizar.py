@@ -50,34 +50,39 @@ def colorir(im):
     med = a[m].mean(axis=0) if m.sum() > 1000 else a.reshape(-1, 3).mean(axis=0)
     ganho = med.mean() / np.maximum(med, 1e-4)
     ganho = 1 + (ganho - 1) * 0.7
-    ganho *= np.array([1.012, 1.0, 0.985])  # toque levemente quente: pele bonita, não “azulada”
+    ganho *= np.array([1.035, 1.0, 0.95])  # tom quente: pele dourada, luz de fim de tarde
     a = np.clip(a * ganho, 0, 1)
 
-    # 2) Exposição igual em todas: leva a mediana de luz para ~0.46.
+    # 2) Exposição igual em todas: leva a mediana de luz para ~0.53 (mais clara).
     med_l = float(np.median(_lum(a)))
-    gama = np.clip(np.log(0.46) / np.log(max(min(med_l, 0.95), 0.05)), 0.7, 1.45)
+    gama = np.clip(np.log(0.53) / np.log(max(min(med_l, 0.95), 0.05)), 0.7, 1.45)
     a = a ** gama
 
-    # 3) Curva suave: pretos levemente abertos (fosco) e altas luzes contidas.
+    # 3) Curva de cinema: S nos tons médios, pretos abertos (fosco) e
+    #    altas luzes que "deitam" suave, sem estourar.
     x = a
-    s = x + 0.18 * (x - 0.5) * (1 - np.abs(2 * x - 1))  # S leve
-    a = 0.035 + s * (0.955 - 0.035)
+    s = x + 0.24 * (x - 0.5) * (1 - np.abs(2 * x - 1))
+    s = np.where(s > 0.75, 0.75 + (s - 0.75) * (1 - 0.35 * (s - 0.75) / 0.25), s)
+    a = 0.045 + s * (0.95 - 0.045)
 
     # 4) Saturação contida, mais contida ainda nos azuis/cianos fortes.
     l = _lum(a)[..., None]
-    sat = np.full(a.shape[:2], 0.86, np.float32)
+    sat = np.full(a.shape[:2], 0.84, np.float32)
     azul = np.clip((a[..., 2] - np.maximum(a[..., 0], a[..., 1])) * 4, 0, 1)
     sat -= 0.16 * azul
     a = l + (a - l) * sat[..., None]
 
-    # 5) Separação de tons sutil: sombras neutras/frias, luzes quentinhas.
+    # 5) Separação de tons (look de cinema, bem sutil): sombras levemente
+    #    petróleo, meios e luzes âmbar.
     l = _lum(a)[..., None]
-    a = a + (1 - l) * np.array([-0.006, 0.0, 0.008]) + l * np.array([0.012, 0.004, -0.010])
+    sombra = np.clip(1 - l * 2, 0, 1)
+    luz = np.clip(l * 1.4 - 0.2, 0, 1)
+    a = a + sombra * np.array([-0.012, 0.004, 0.010]) + luz * np.array([0.022, 0.008, -0.020])
 
     # 6) Vinheta bem leve para segurar o olhar no centro.
     yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
     r = np.sqrt(((xx / a.shape[1]) - 0.5) ** 2 + ((yy / a.shape[0]) - 0.5) ** 2) / 0.7071
-    a = a * (1 - 0.12 * r[..., None] ** 2.2)
+    a = a * (1 - 0.16 * r[..., None] ** 2.0)
 
     return Image.fromarray((np.clip(a, 0, 1) * 255 + 0.5).astype(np.uint8))
 
