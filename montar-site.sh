@@ -8,5 +8,6 @@ cp index.html .site/
 cp horarios/index.html .site/horarios/index.html
 cp -r portfolio .site/portfolio
 cp -r portfolio-video .site/portfolio-video
+mkdir -p .site/trabalhos && cp trabalhos/index.html .site/trabalhos/index.html
 cp -r ecossistema/dist .site/ecossistema
 bash analises-instagram/publicar-site.sh
