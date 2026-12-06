@@ -28,20 +28,20 @@ function linhaE(u, p) { // linha de referência: ponta do nariz ao queixo, prolo
 }
 window.SLIDES = {
   '01': { al:'centro',
-    area: foto({ src:'perfil-antes.jpg', w:358, h:638, k:1.12, chip:'antes' }) + foto({ src:'perfil-depois.jpg', w:358, h:638, k:1.12, chip:'depois' }),
+    area: foto({ src:'perfil-antes.jpg', w:358, h:638, k:1.37, chip:'antes' }) + foto({ src:'perfil-depois.jpg', w:358, h:638, k:1.37, chip:'depois' }),
     h:'Por que esse resultado parece <i>natural</i>?', p:'Um planejamento que considera o perfil facial como um todo.' },
-  '02': { area: foto({ src:'baixo-antes.jpg', w:720, h:636, k:1.22, chip:'antes' }),
+  '02': { area: foto({ src:'baixo-antes.jpg', w:720, h:636, k:1.31, chip:'antes' }),
     h:'A <i>queixa</i> dela', cit:'“Meu nariz e meu queixo me incomodavam e eu sentia que meu perfil poderia ter mais harmonia.”' },
-  '03': { area: foto({ src:'perfil-antes-2.jpg', w:358, h:638, k:1.1, pad:250, chip:'antes', ov: u => {
+  '03': { area: foto({ src:'perfil-antes-2.jpg', w:358, h:638, k:1.35, pad:250, chip:'antes', ov: u => {
       const p = P['perfil-antes-2.jpg'], lx = -60;
       return rotulo(u, p.n, 'Nariz', lx) + rotulo(u, p.l, 'Lábios', lx) + rotulo(u, p.q, 'Queixo', lx)
         + `<path d="M ${lx-110} ${p.n[1]-10} L ${lx-124} ${p.n[1]-10} L ${lx-124} ${p.q[1]+10} L ${lx-110} ${p.q[1]+10}" fill="none" stroke="${AC}" stroke-width="${2*u}"/>`
         + `<text x="${lx-136}" y="${(p.n[1]+p.q[1])/2}" text-anchor="middle" transform="rotate(-90 ${lx-136} ${(p.n[1]+p.q[1])/2})" font-family="Inter" font-weight="700" font-size="${15*u}" letter-spacing="${3*u}" fill="${AC}">EM CONJUNTO</text>`
         + ponto(u, p.n) + ponto(u, p.l) + ponto(u, p.q); } }),
     h:'O que eu <i>observei</i>', p:'Na avaliação, percebi que nariz, queixo e lábios precisavam ser analisados em conjunto, pois são regiões que influenciam diretamente o equilíbrio do perfil.' },
-  '04': { area: foto({ src:'baixo-depois.jpg', w:720, h:637, k:1.12, chip:'depois' }),
+  '04': { area: foto({ src:'baixo-depois.jpg', w:720, h:637, k:1.31, chip:'depois' }),
     h:'O que foi <i>feito</i>', chips:['Nariz','Queixo','Lábios'], p:'Planejamento de perfiloplastia, contemplando nariz, queixo e lábios, respeitando as características e proporções individuais.' },
-  '05': { area: foto({ src:'perfil-depois-2.jpg', w:358, h:638, k:1.1, pad:250, chip:'depois', ov: u => {
+  '05': { area: foto({ src:'perfil-depois-2.jpg', w:358, h:638, k:1.35, pad:250, chip:'depois', ov: u => {
       const p = P['perfil-depois-2.jpg'], lx = -60;
       return `<polyline points="${p.n} ${p.l} ${p.q}" fill="none" stroke="${AC}" stroke-width="${3*u}"/>`
         + `<text x="${lx}" y="${p.n[1]-6}" text-anchor="end" font-family="Inter" font-weight="700" font-size="${30*u}" fill="${TX}">Três regiões,</text>`
@@ -50,10 +50,10 @@ window.SLIDES = {
         + ponto(u, p.n) + ponto(u, p.l) + ponto(u, p.q); } }),
     h:'O que escolhi <i>não</i> fazer', p:'Não tratar cada região de forma isolada. A proposta foi buscar equilíbrio entre as três estruturas, sem exageros e respeitando a identidade facial.' },
   '06': { al:'centro',
-    area: foto({ src:'perfil-antes-2.jpg', w:358, h:638, k:1.0, chip:'antes', ov: u => linhaE(u, P['perfil-antes-2.jpg']) })
-        + foto({ src:'perfil-depois-2.jpg', w:358, h:638, k:1.0, chip:'depois', ov: u => linhaE(u, P['perfil-depois-2.jpg']) }),
+    area: foto({ src:'perfil-antes-2.jpg', w:358, h:638, k:1.37, chip:'antes', ov: u => linhaE(u, P['perfil-antes-2.jpg']) })
+        + foto({ src:'perfil-depois-2.jpg', w:358, h:638, k:1.37, chip:'depois', ov: u => linhaE(u, P['perfil-depois-2.jpg']) }),
     k:'Linha tracejada: da ponta do nariz ao queixo', h:'O <i>resultado</i>', p:'Um perfil planejado de forma integrada, buscando harmonia entre nariz, queixo e lábios, sem perder a naturalidade.' },
-  '07': { area: foto({ src:'01-bruna-uniforme.jpg', w:1932, h:2576, k:0.42, vy:420, vh:1600 }),
+  '07': { area: foto({ src:'01-bruna-uniforme.jpg', w:1932, h:2576, k:0.5, vy:380, vh:1520 }),
     h:'Cada rosto é <i>único</i>.', p:'Cada rosto tem suas particularidades e merece um planejamento individualizado.', b:'Agende sua avaliação.',
     ass:'DRA. BRUNA PRESTES<br>ODONTOLOGIA ESTÉTICA | HARMONIZAÇÃO FACIAL<br>CRO-GO 19320' },
 };
