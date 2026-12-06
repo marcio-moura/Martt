@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Carrossel · Método BP Harmony · formato 02</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,500;1,8..60,600&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Formato 02 do padrão MARTT (02/12/2026), 1080x1440 (3:4): foto escura e de clima; título grande branco sem serifa,
+     apertado, com uma palavra em serifada itálica; apoio menor embaixo; frase final em negrito; nome pequeno no topo.
+     Capa com texto centralizado, telas internas alinhadas à esquerda. */
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { width:1080px; height:1440px; overflow:hidden; background:#111; }
+  .tela { position:relative; width:1080px; height:1440px; display:flex; flex-direction:column; align-items:center; padding:130px 100px; }
+  .tela.topo { justify-content:flex-start; padding-top:170px; } .tela.meio { justify-content:center; } .tela.baixo { justify-content:flex-end; }
+  .foto { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:saturate(.75) contrast(1.08) brightness(.72); }
+  .sem-foto { position:absolute; inset:0; background:linear-gradient(160deg,#3a3f3c,#151716); }
+  .veu { position:absolute; inset:0; background:radial-gradient(ellipse at 40% 50%, rgba(0,0,0,.30), rgba(0,0,0,.08) 70%); }
+  .baixo .veu { background:linear-gradient(to top, rgba(0,0,0,.62) 0%, rgba(0,0,0,.25) 45%, rgba(0,0,0,.05) 70%); }
+  .topo .veu { background:linear-gradient(to bottom, rgba(0,0,0,.6) 0%, rgba(0,0,0,.2) 45%, rgba(0,0,0,.05) 70%); }
+  .nome { position:absolute; top:64px; left:0; right:0; text-align:center; font-family:'Inter'; font-weight:700; font-size:20px; letter-spacing:.24em; text-transform:uppercase; color:#fff; opacity:.8; }
+  .logo { position:absolute; top:56px; left:50%; width:170px; transform:translateX(-50%); opacity:.82; filter:drop-shadow(0 1px 6px rgba(0,0,0,.35)); }
+  .txt { position:relative; width:100%; color:#fff; display:flex; flex-direction:column; gap:30px; text-shadow:0 2px 24px rgba(0,0,0,.35); }
+  .centro .txt { align-items:center; text-align:center; }
+  h1 { font-family:'Inter', Helvetica, Arial, sans-serif; font-weight:800; font-size:104px; line-height:.98; letter-spacing:-.035em; max-width:860px; text-wrap:balance; }
+  h1 i { font-family:'Source Serif 4', Georgia, serif; font-style:italic; font-weight:500; letter-spacing:-.01em; }
+  .num { font-family:'Inter'; font-weight:700; font-size:26px; letter-spacing:.2em; opacity:.75; }
+  .apoio { font-family:'Inter'; font-weight:500; font-size:40px; line-height:1.28; max-width:760px; opacity:.92; text-wrap:pretty; }
+  .apoio i { font-family:'Source Serif 4', Georgia, serif; font-style:italic; }
+  .forte { font-family:'Inter'; font-weight:800; font-size:42px; line-height:1.25; max-width:780px; }
+  .cro { font-family:'Inter'; font-weight:600; font-size:24px; letter-spacing:.08em; opacity:.8; }
+</style>
+</head>
+<body>
+<div id="tela" class="tela"></div>
+<script src="textos.js"></script>
+<script>
+  // n = número pequeno acima do título · h = título (<i>palavra</i> em serifada itálica) · p = apoio · b = negrito · c = CRO
+  // al:'centro' na capa · pos = topo | meio | baixo · foto = arquivo em fotos/ · fp = enquadramento
+  const s = window.SLIDES[new URLSearchParams(location.search).get('s')];
+  const el = document.getElementById('tela');
+  el.className = 'tela ' + (s.pos || 'meio') + (s.al === 'centro' ? ' centro' : '');
+  const foto = s.foto ? `<img class="foto" src="fotos/${s.foto}" style="object-position:${s.fp || '50% 50%'}">` : '<div class="sem-foto"></div>';
+  el.innerHTML = foto + `<div class="veu"></div><img class="logo" src="fotos/logo-bp.png"><div class="txt">`
+    + (s.n ? `<div class="num">${s.n}</div>` : '') + (s.h ? `<h1>${s.h}</h1>` : '') + (s.p ? `<div class="apoio">${s.p}</div>` : '')
+    + (s.b ? `<div class="forte">${s.b}</div>` : '') + (s.c ? `<div class="cro">${s.c}</div>` : '') + `</div>`;
+</script>
+</body>
+</html>
