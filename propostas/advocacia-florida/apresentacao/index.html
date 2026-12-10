@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Martt Co. · Apresentação para Stephanie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F8F7F2;--ink:#242522;--sand:#E8E3D8;--muted:#8D8B82;--soft:#4a4a45;--sage:#8FB5A3;--sage-dark:#6F9885}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:#1b1c1a;overflow:hidden}
+  body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink)}
+  #stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:center;background:var(--bg);overflow:hidden}
+  .slide{position:absolute;inset:0;padding:96px 88px 60px;display:none;flex-direction:column;justify-content:center}
+  .slide.on{display:flex;animation:in .45s ease}
+  .slide.sand{background:var(--sand)}
+  .slide.dark{background:var(--ink);color:var(--bg)}
+  @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  .brand{position:absolute;left:88px;top:40px;font-family:'Plus Jakarta Sans';font-weight:800;font-size:18px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+  .brand i{width:27px;height:9px;background:var(--sage-dark);display:inline-block}
+  .dark .brand i{background:var(--sage)}
+  .eyebrow{font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);display:flex;align-items:center;gap:12px;margin-bottom:18px}
+  .eyebrow i{width:22px;height:7px;background:var(--sage);display:inline-block}
+  h1,h2,h3,.big{font-family:'Plus Jakarta Sans';letter-spacing:-.02em}
+  h1{font-weight:800;font-size:76px;line-height:1.04}
+  h2{font-weight:800;font-size:52px;line-height:1.08;margin-bottom:28px}
+  h1 em,h2 em,.big em{font-style:normal;color:var(--sage-dark)}
+  .dark h1 em,.dark h2 em,.dark .big em{color:var(--sage)}
+  h3{font-weight:700;font-size:24px;line-height:1.2}
+  p.lead{font-size:24px;line-height:1.45;max-width:820px;color:var(--soft)}
+  .dark p.lead{color:#cfcdc4}
+  .big{font-weight:800;font-size:60px;line-height:1.1;max-width:1000px}
+
+  /* passo a passo */
+  .step{opacity:0;transform:translateY(12px);transition:opacity .4s ease,transform .4s ease}
+  .step.show{opacity:1;transform:none}
+  .step.dim{opacity:.35}
+
+  .list{display:grid;gap:16px;max-width:980px}
+  .list>div{background:#fff;border-left:8px solid var(--sage);padding:20px 26px}
+  .sand .list>div{background:var(--bg)}
+  .list b{display:block;font-family:'Plus Jakarta Sans';font-size:24px;margin-bottom:4px}
+  .list span{font-size:19px;color:var(--soft)}
+
+  .duo{display:grid;grid-template-columns:1fr 70px 1fr;align-items:center;gap:10px;margin-top:10px}
+  .duo .box{background:#fff;padding:30px;min-height:210px}
+  .duo .box h3{font-size:30px;margin-bottom:10px}
+  .duo .box p{font-size:19px;color:var(--soft)}
+  .duo .arrow{font-family:'Plus Jakarta Sans';font-weight:800;font-size:44px;color:var(--sage-dark);text-align:center}
+
+  /* portfólio */
+  .grid7{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:0}
+  .grid7 figure{background:#111;height:200px;overflow:hidden;position:relative}
+  .grid7 img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .grid7 figcaption{position:absolute;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;padding:8px 10px}
+
+  .case{display:grid;grid-template-columns:1fr 330px 330px;gap:22px;align-items:center;height:100%}
+  .case .txt{padding-right:20px}
+  .case .shot{height:560px;overflow:hidden;background:#111;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+  .case .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+  .case .tag{display:inline-block;background:var(--sage-dark);color:#fff;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;padding:6px 12px;margin-bottom:16px}
+  .case h2{font-size:44px;margin-bottom:18px}
+  .case ul{list-style:none;display:grid;gap:12px}
+  .case li{font-size:20px;line-height:1.4;padding-left:28px;position:relative;color:var(--soft)}
+  .case li::before{content:"";position:absolute;left:0;top:13px;width:14px;height:5px;background:var(--sage)}
+  .case li b{color:var(--ink)}
+
+  /* método */
+  .flow{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:6px}
+  .flow div{background:#fff;padding:20px 16px;min-height:250px;border-top:8px solid var(--sage)}
+  .flow div.you{border-top-color:var(--ink)}
+  .flow small{font-family:'Plus Jakarta Sans';font-weight:800;color:var(--sage-dark);font-size:16px}
+  .flow h3{font-size:20px;margin:8px 0 8px}
+  .flow p{font-size:15px;color:var(--soft);line-height:1.4}
+  .flow em{display:block;margin-top:10px;font-style:normal;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .loop{margin-top:18px;font-weight:600;font-size:18px;color:var(--sage-dark)}
+
+  .ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .ideas div{background:var(--bg);padding:28px;min-height:280px;display:flex;flex-direction:column}
+  .ideas small{font-family:'Plus Jakarta Sans';font-weight:800;color:var(--sage-dark);font-size:18px}
+  .ideas h3{font-size:27px;margin:12px 0 14px}
+  .ideas p{font-size:17px;color:var(--soft);margin-top:auto}
+
+  .deliver{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;max-width:1080px}
+  .deliver div{display:flex;gap:16px;align-items:flex-start;font-size:23px;line-height:1.35;padding:14px 0;border-bottom:1.5px solid var(--sand)}
+  .deliver div::before{content:"";flex:0 0 22px;height:7px;margin-top:13px;background:var(--sage)}
+
+  .prices{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;align-items:stretch}
+  .price{background:#fff;padding:26px 32px}
+  .price.main{border:3px solid var(--sage-dark)}
+  .price .tagp{display:inline-block;background:var(--sage-dark);color:#fff;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;margin-bottom:14px}
+  .price h3{font-size:28px}
+  .price p{font-size:17px;color:var(--muted);margin-top:4px}
+  .price .v{font-family:'Plus Jakarta Sans';font-weight:800;font-size:60px;letter-spacing:-.02em;margin-top:14px}
+  .price .v small{font-size:22px;color:var(--muted)}
+  .price .old{font-size:20px;color:var(--muted);text-decoration:line-through;margin-top:14px}
+  .price .old + .v{margin-top:0}
+  .price .deal{margin-top:16px;padding-top:16px;border-top:2px solid var(--sand);font-size:21px}
+  .price .deal b{font-family:'Plus Jakarta Sans';color:var(--sage-dark)}
+
+  .agenda{display:grid;gap:4px;margin-top:8px;max-width:900px}
+  .agenda div{display:grid;grid-template-columns:150px 1fr;font-size:24px;padding:16px 0;border-bottom:1.5px solid #3a3b38}
+  .agenda b{font-family:'Plus Jakarta Sans';color:var(--sage)}
+
+  /* interface */
+  #bar{position:fixed;left:0;bottom:0;height:4px;background:var(--sage);transition:width .3s}
+  #count{position:fixed;right:18px;bottom:14px;color:#8d8b82;font:600 13px Manrope;letter-spacing:.06em}
+  #notes{position:fixed;left:0;right:0;bottom:0;background:rgba(20,20,18,.96);color:#e8e3d8;font:16px/1.5 Manrope;padding:16px 26px 22px;display:none;max-height:40vh;overflow:auto}
+  #notes b{color:var(--sage);font-family:'Plus Jakarta Sans'}
+  body.notes #notes{display:block}
+  #help{position:fixed;left:18px;bottom:12px;color:#6d6b63;font:600 12px Manrope}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide dark" data-notes="Abra com calma. Agradeça o tempo dela e diga que preparou a apresentação a partir do que ela contou. Não fale de preço aqui.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>Para Stephanie · Advocacia cível e do consumidor</p>
+    <h1>Você já achou o que funciona.<br><em>Falta estrutura pra repetir.</em></h1>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide sand" data-notes="Revele um ponto por vez e confirme com ela: 'foi isso, né?'. Ela tem que se sentir ouvida antes de qualquer proposta.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>O que você me contou</p>
+    <h2>Três pontos que guiam esta conversa</h2>
+    <div class="list">
+      <div class="step"><b>O vídeo educativo funcionou</b><span>Simples, gravado caminhando, explicando a demanda, impulsionado por você mesma.</span></div>
+      <div class="step"><b>Chegaram muitos contatos desqualificados</b><span>Gente aleatória ou que só queria tirar dúvida.</span></div>
+      <div class="step"><b>O custo subiu, e agora é em dólar</b><span>E os seus honorários são em real.</span></div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide dark" data-notes="Pausa. Deixe a frase respirar. Essa é a virada da conversa: o problema não é ela, nem o anúncio. É falta de processo.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="big">O problema não foi o anúncio.</p>
+    <p class="big step" style="margin-top:14px"><em>Faltou um processo pra transformar o vídeo que deu certo em algo que se repete todo mês.</em></p>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide" data-notes="Explique a lógica: o vídeo filtra quem tem o problema, o anúncio só amplia. É por isso que conteúdo e tráfego andam juntos. Cite a OAB no fim, mostra que você entende do mercado dela.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>Diagnóstico</p>
+    <h2>Conteúdo filtra. <em>Anúncio leva longe.</em></h2>
+    <div class="duo">
+      <div class="box step"><h3>O vídeo faz o filtro</h3><p>Quando ele explica um problema concreto (voo cancelado, cobrança indevida, nome negativado), quem chega já tem o problema.</p></div>
+      <div class="arrow step">→</div>
+      <div class="box step"><h3>O anúncio amplia</h3><p>Coloca esse vídeo na frente dos brasileiros certos. Cada real rende mais, e a verba pode ser menor.</p></div>
+    </div>
+    <p class="lead step" style="margin-top:26px;font-size:18px;color:var(--muted)">Tudo dentro do Provimento 205/2021 da OAB: conteúdo informativo, sem promessa de resultado e sem captação direta.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide sand" data-notes="Mostre que a Martt atende segmentos diferentes: política, saúde, estética, arquitetura, agro e comércio. Diga que vai mostrar os casos mais parecidos com o dela.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>Quem já passou pela Martt</p>
+    <h2 style="margin-bottom:20px">Perfis que a gente estrutura</h2>
+    <div class="grid7">
+      <figure class="step"><img src="img/marden-perfil.jpg" alt="Perfil do prefeito Marden"><figcaption>Gestão pública</figcaption></figure>
+      <figure class="step"><img src="img/mariana-perfil.jpg" alt="Perfil da Dra. Mariana"><figcaption>Médica</figcaption></figure>
+      <figure class="step"><img src="img/muni-perfil.jpg" alt="Perfil da Clínica Muni"><figcaption>Clínica</figcaption></figure>
+      <figure class="step"><img src="img/jordana-perfil.jpg" alt="Perfil da arquiteta Jordana Marques"><figcaption>Arquiteta</figcaption></figure>
+      <figure class="step"><img src="img/lepetit-perfil.jpg" alt="Perfil da Le Petit Confeitaria"><figcaption>Confeitaria</figcaption></figure>
+      <figure class="step"><img src="img/saogermano-perfil.jpg" alt="Perfil da São Germano Leilões"><figcaption>Leilões</figcaption></figure>
+      <figure class="step"><img src="img/pedro-perfil.jpg" alt="Perfil de Pedro Freitas Agronegócios"><figcaption>Agronegócio</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- 6 Mariana -->
+  <section class="slide" data-notes="O caso mais parecido com o dela: profissional liberal, com conselho de classe (CRM), que não pode prometer resultado. Mostre os vídeos com gancho em texto na tela. Se tiver um resultado concreto (mais agendamentos, mensagens), fale aqui.">
+    <div class="case">
+      <div class="txt">
+        <span class="tag">Profissional liberal · Saúde</span>
+        <h2>Dra. Mariana</h2>
+        <ul>
+          <li class="step"><b>Profissão regulada,</b> assim como a sua: o CRM tem regras parecidas com as da OAB.</li>
+          <li class="step"><b>Gancho em texto na tela</b> pra prender quem está rolando o feed.</li>
+          <li class="step"><b>Ela no centro,</b> falando com a paciente. Confiança vem de rosto.</li>
+        </ul>
+      </div>
+      <div class="shot step"><img src="img/mariana-perfil.jpg" alt=""></div>
+      <div class="shot step"><img src="img/mariana-galeria.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- 7 Muni -->
+  <section class="slide sand" data-notes="Aponte o vídeo 'Rotavírus é só uma diarreia?'. É exatamente o formato que funcionou pra ela: pergunta comum, resposta educativa. No caso dela seria 'Voo cancelado: você tem direito a quê?'.">
+    <div class="case">
+      <div class="txt">
+        <span class="tag">Clínica · Conteúdo educativo</span>
+        <h2>Clínica Muni</h2>
+        <ul>
+          <li class="step"><b>"Rotavírus é só uma diarreia?"</b> Pergunta que o paciente já faz, respondida em vídeo.</li>
+          <li class="step"><b>É o mesmo formato</b> do vídeo que deu certo pra você.</li>
+          <li class="step"><b>Educa antes de vender.</b> Quem chega no WhatsApp já sabe o que precisa.</li>
+        </ul>
+      </div>
+      <div class="shot step"><img src="img/muni-perfil.jpg" alt=""></div>
+      <div class="shot step"><img src="img/muni-galeria.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- 8 Jordana -->
+  <section class="slide" data-notes="Mostre os carrosséis com fotos dela. É o que vamos fazer toda semana: ela aparecendo, contando bastidor, criando proximidade com o público.">
+    <div class="case">
+      <div class="txt">
+        <span class="tag">Profissional liberal · Carrossel</span>
+        <h2>Jordana Marques</h2>
+        <ul>
+          <li class="step"><b>Carrossel com fotos dela</b> e frases que puxam a leitura.</li>
+          <li class="step"><b>Bastidor e opinião,</b> não só portfólio. Cria proximidade.</li>
+          <li class="step"><b>Identidade visual consistente,</b> que faz o perfil parecer um escritório de verdade.</li>
+        </ul>
+      </div>
+      <div class="shot step"><img src="img/jordana-perfil.jpg" alt=""></div>
+      <div class="shot step"><img src="img/jordana-galeria.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- 9 Marden -->
+  <section class="slide sand" data-notes="Caso de escala: mostra que a estrutura aguenta volume. Fale rápido, é prova de capacidade, não o centro da conversa.">
+    <div class="case">
+      <div class="txt">
+        <span class="tag">Escala · 76 mil seguidores</span>
+        <h2>Marden</h2>
+        <ul>
+          <li class="step"><b>Volume alto de conteúdo,</b> todo dia, sem perder a qualidade.</li>
+          <li class="step"><b>Dado vira conteúdo:</b> números e resultados explicados de forma simples.</li>
+          <li class="step"><b>A mesma estrutura</b> que vamos aplicar no seu perfil.</li>
+        </ul>
+      </div>
+      <div class="shot step"><img src="img/marden-perfil.jpg" alt=""></div>
+      <div class="shot step"><img src="img/marden-galeria.jpg" alt=""></div>
+    </div>
+  </section>
+
+  <!-- 10 Método -->
+  <section class="slide" data-notes="Revele etapa por etapa. Destaque que ela só entra em duas (aprovar roteiro e gravar). O resto é com a Martt, tudo online.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>O Método Martt</p>
+    <h2>Do assunto ao cliente, <em>em sete etapas</em></h2>
+    <div class="flow">
+      <div class="step"><small>01</small><h3>Ideação</h3><p>Dúvidas e casos do escritório viram pautas.</p><em>Martt</em></div>
+      <div class="step"><small>02</small><h3>Roteiro</h3><p>Gancho e assunto pensados pro seu público.</p><em>Você aprova</em></div>
+      <div class="step you"><small>03</small><h3>Gravação</h3><p>No celular, onde estiver, seguindo o roteiro.</p><em>Você</em></div>
+      <div class="step"><small>04</small><h3>Finalização</h3><p>Gancho e legenda na tela, carrossel e artes.</p><em>Martt</em></div>
+      <div class="step"><small>05</small><h3>Decupagem</h3><p>Novos assuntos a partir do que você gravou.</p><em>Martt</em></div>
+      <div class="step"><small>06</small><h3>Anúncio</h3><p>O que engaja vira anúncio, pros brasileiros certos.</p><em>Martt</em></div>
+      <div class="step"><small>07</small><h3>Análise</h3><p>Custo por contato e qualidade de quem chegou.</p><em>Martt</em></div>
+    </div>
+    <p class="loop step">A análise alimenta a ideação do ciclo seguinte.</p>
+  </section>
+
+  <!-- 11 Ideias -->
+  <section class="slide sand" data-notes="Esse é o presente da chamada: ela sai com 3 pautas, mesmo que não feche. Pergunte qual delas ela mais ouve no escritório.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>Pra começar</p>
+    <h2>Três pautas que eu gravaria primeiro</h2>
+    <div class="ideas">
+      <div class="step"><small>01</small><h3>"Seu voo foi cancelado. Você sabe o que pode pedir?"</h3><p>Pergunta que todo brasileiro que viaja já fez.</p></div>
+      <div class="step"><small>02</small><h3>"Morando fora e com o nome negativado no Brasil?"</h3><p>Fala direto com quem está nos EUA e tem pendência aqui.</p></div>
+      <div class="step"><small>03</small><h3>"Cobrança que você não reconhece no cartão: o que fazer"</h3><p>Problema comum, educativo e fácil de entender.</p></div>
+    </div>
+  </section>
+
+  <!-- 12 Entregas -->
+  <section class="slide" data-notes="Leia os itens no ritmo dela. Reforce: tudo online, ela só grava. Ainda não fale de valor.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>O que você recebe, por perfil</p>
+    <h2>Tudo online, <em>todo mês</em></h2>
+    <div class="deliver">
+      <div class="step">Direção geral: estratégia, posicionamento, feed e stories</div>
+      <div class="step">12 roteiros com gancho e assunto pensados pra você</div>
+      <div class="step">Gancho e legenda em texto na tela dos vídeos</div>
+      <div class="step">1 carrossel por semana com suas fotos</div>
+      <div class="step">Artes avulsas pra campanha ou informativo</div>
+      <div class="step">Gestão de tráfego no Instagram e no Facebook</div>
+    </div>
+  </section>
+
+  <!-- 13 Investimento -->
+  <section class="slide sand" data-notes="Primeiro a advocacia. Depois revele o pacote com o personal e só por último a condição de 3 meses. Se ela achar caro: dá pra ir a R$ 3.500, pedindo os 3 meses em troca. Esse valor NÃO aparece na tela.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>Investimento · em real</p>
+    <h2>Duas formas de começar</h2>
+    <div class="prices">
+      <div class="price step"><h3>Advocacia</h3><p>O perfil do escritório, com o Método Martt completo.</p><div class="v">R$ 2.500 <small>/mês</small></div></div>
+      <div class="price main step"><span class="tagp">Recomendado</span><h3>Advocacia + Personal</h3><p>Os dois perfis, com a mesma entrega em cada um.</p><div class="old">R$ 5.000 separados</div><div class="v">R$ 4.000 <small>/mês</small></div>
+        <div class="deal step">Fechando 3 meses: <b>R$ 3.750/mês</b>, em cobrança mensal recorrente.</div></div>
+    </div>
+    <p class="lead step" style="font-size:17px;margin-top:18px;color:var(--muted)">A verba dos anúncios é paga direto à plataforma, e quem define o valor é você.</p>
+  </section>
+
+  <!-- 14 Fechamento -->
+  <section class="slide dark" data-notes="Pergunte direto: 'Faz sentido pra você? Qual das duas opções combina mais com o seu momento?'. Depois, fique em silêncio e deixe ela responder.">
+    <div class="brand"><i></i>Martt Co.</div>
+    <p class="eyebrow"><i></i>Próximo passo</p>
+    <h2>Começando agora, <em>o primeiro mês fica assim</em></h2>
+    <div class="agenda">
+      <div class="step"><b>Semana 1</b><span>Estratégia, pautas e os primeiros roteiros</span></div>
+      <div class="step"><b>Semana 2</b><span>Você grava, a gente finaliza e publica</span></div>
+      <div class="step"><b>Semana 3</b><span>Os vídeos que engajam viram anúncio</span></div>
+      <div class="step"><b>Semana 4</b><span>Primeira leitura dos números e ajustes</span></div>
+    </div>
+  </section>
+</div>
+
+<div id="bar"></div>
+<div id="count"></div>
+<div id="help">→ avançar · ← voltar · N notas · F tela cheia</div>
+<div id="notes"></div>
+
+<script>
+  const slides=[...document.querySelectorAll('.slide')];
+  let s=0,k=0;
+  const steps=i=>[...slides[i].querySelectorAll('.step')];
+  function fit(){const st=document.getElementById('stage');const r=Math.min(innerWidth/1280,innerHeight/720);st.style.transform=`translate(-50%,-50%) scale(${r})`}
+  function render(){
+    slides.forEach((el,i)=>el.classList.toggle('on',i===s));
+    steps(s).forEach((el,i)=>el.classList.toggle('show',i<k));
+    document.getElementById('bar').style.width=((s+1)/slides.length*100)+'%';
+    document.getElementById('count').textContent=(s+1)+' / '+slides.length;
+    const n=slides[s].dataset.notes||'';
+    document.getElementById('notes').innerHTML='<b>Notas · tela '+(s+1)+'</b><br>'+n;
+    history.replaceState(null,'','#'+(s+1));
+  }
+  function next(){if(k<steps(s).length){k++;steps(s)[k-1].classList.add('show')}else if(s<slides.length-1){s++;k=0;render()}}
+  function prev(){if(k>0){k--;steps(s)[k].classList.remove('show')}else if(s>0){s--;k=steps(s).length;render()}}
+  addEventListener('keydown',e=>{
+    if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
+    else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
+    else if(e.key==='n'||e.key==='N')document.body.classList.toggle('notes');
+    else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}
+    else if(e.key==='Home'){s=0;k=0;render()}
+  });
+  addEventListener('click',e=>{if(e.target.closest('#notes'))return;(e.clientX<innerWidth/4)?prev():next()});
+  addEventListener('resize',fit);
+  const h=parseInt(location.hash.slice(1));if(h>0&&h<=slides.length)s=h-1;
+  fit();render();
+</script>
+</body>
+</html>
