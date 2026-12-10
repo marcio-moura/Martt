@@ -7,6 +7,10 @@ description: Via de Prospecção da MARTT (DM no Instagram). Use quando o usuár
 
 Canal único por enquanto: **DM no Instagram**. Não sugerir outro canal até a revisão de 15/01/2027, salvo se o usuário pedir.
 
+Processo oficial: doc "Processo de prospecção MARTT" (https://claude.ai/artifact/9JunehJBJZKAc1tiag3riN). Ele é a referência; esta skill o resume. Se o usuário mudar o processo no doc, ler o doc antes de seguir esta skill.
+
+Fluxo: lista → aquecimento (dia 0) → primeira DM (dia 1) → resposta (sim, objeção ou nada) → Raio-X (até 3 dias úteis) → convite com 2 horários → conversa de 30 min (via `conversa-de-venda`). Sem resposta: toque no dia 4, último toque no dia 8, geladeira por 60 dias. Objeção: um novo pedido; segundo "não" claro, geladeira.
+
 Base de estudo (ler a ficha quando precisar do detalhe):
 - `estudo/livros/01-prospeccao-fanatica.md`: rotina, pirâmide, estrutura em 5 passos, números
 - `estudo/livros/04-objecoes.md`: objeções na abordagem
@@ -20,7 +24,7 @@ Base de estudo (ler a ficha quando precisar do detalhe):
 
 ### 1. Montar a lista da semana (segunda)
 - 50 perfis que se encaixam: negócio local de Goiânia e região, postou nos últimos 30 dias, de 1 mil a 30 mil seguidores, vende algo de valor médio ou alto, mostra sinal de investimento (site, anúncio, alguém postando).
-- Ordenar pela pirâmide: os que mais se encaixam primeiro.
+- Pontuar de 0 a 5 (1 ponto por critério acima). Camada A = 5, B = 4, C = 3; 0 a 2 fica fora. Abordar A, depois B, depois C.
 - Para cada perfil, anotar **uma observação específica** (um post, um reel, a bio) que vai abrir a DM.
 - Nunca inventar dados de um perfil. Se não houver como ver o perfil, pedir ao usuário prints ou o @ e deixar a observação em branco.
 
@@ -42,7 +46,10 @@ Dia 0: aquecer (seguir, curtir 2 posts, responder 1 story). Dia 1: primeira DM. 
 - Respondeu com objeção: usar o roteiro **amortecer → quebrar a expectativa → pedir de novo** e o banco de objeções da ficha 04.
 - Depois do Raio-X: convidar para a conversa de 30 min com duas opções de horário.
 
-### 5. Leitura semanal (sexta)
+### 5. Rotina do bloco (9h00 às 9h45)
+9h00 responder quem respondeu; 9h10 toques do dia; 9h20 10 DMs novas; 9h40 aquecer os perfis de amanhã e registrar. Raio-X gravado à tarde.
+
+### 6. Leitura semanal (sexta)
 Pedir ao usuário os números da semana (abordagens, respostas, Raio-X, conversas) e comparar com a meta:
 - Resposta abaixo de 10%: trocar a primeira frase; testar outra observação de abertura.
 - Muitas respostas e poucos Raio-X aceitos: rever o pedido e a ponte.
