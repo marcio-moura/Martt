@@ -81,6 +81,13 @@
 
   footer{padding:32px 0 44px;border-top:1.5px solid var(--sand);font-size:13px;color:var(--muted)}
   footer .wrap{display:flex;flex-direction:column;gap:6px}
+  .old{color:var(--muted);text-decoration:line-through;font-size:15px;margin-top:10px}
+  .old + .price{margin-top:0}
+  .deal{margin-top:10px;padding-top:10px;border-top:1.5px solid var(--sand);font-size:15px}
+  .deal b{font-family:'Plus Jakarta Sans',sans-serif;color:var(--sage-dark)}
+  ul.inc{list-style:none;margin-top:10px;display:grid;gap:7px}
+  ul.inc li{font-size:15px;padding-left:20px;position:relative}
+  ul.inc li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:4px;background:var(--sage)}
 </style>
 </head>
 <body>
@@ -142,23 +149,33 @@
   <section>
     <div class="wrap">
       <p class="eyebrow"><i></i>Investimento</p>
-      <h2>Um plano, tudo incluso</h2>
+      <h2>Duas formas de começar</h2>
       <p>Todo o trabalho é online. Você paga a Martt em real. A verba dos anúncios é paga direto à plataforma, e quem define o valor é você.</p>
-      <div class="plans" style="margin-top:20px">
-        <div class="plan main">
-          <span class="tag">Método Martt</span>
-          <h3>Conteúdo e tráfego</h3>
-          <p class="muted">Estratégia, roteiro, arte e anúncio trabalhando juntos.</p>
+      <div class="extra" style="margin-top:20px">
+        <b>O que entra em cada perfil</b>
+        <ul class="inc">
+          <li>Direção geral: estratégia, posicionamento e direção de feed e stories</li>
+          <li>12 roteiros por mês, com gancho e assunto pensados para o seu público</li>
+          <li>Gancho e legenda em texto na tela dos seus vídeos</li>
+          <li>1 carrossel por semana com suas fotos, para criar proximidade</li>
+          <li>Artes avulsas quando precisar, para campanha ou informativo (até 4 por semana)</li>
+          <li>Gestão de tráfego pago no Instagram e no Facebook</li>
+          <li>Relatório mensal e reunião de ajuste</li>
+        </ul>
+      </div>
+      <div class="plans" style="margin-top:14px">
+        <div class="plan">
+          <h3>Advocacia</h3>
+          <p class="muted">O perfil do escritório, com o Método Martt completo.</p>
           <p class="price">R$ 2.500 <small>/mês</small></p>
-          <ul>
-            <li>Direção geral: estratégia, posicionamento e direção de feed e stories</li>
-            <li>12 roteiros por mês, com gancho e assunto pensados para o seu público</li>
-            <li>Gancho e legenda em texto na tela dos seus vídeos</li>
-            <li>1 carrossel por semana com suas fotos, para criar proximidade</li>
-            <li>Artes avulsas quando precisar, para campanha ou informativo (até 4 por semana)</li>
-            <li>Gestão de tráfego pago no Instagram e no Facebook</li>
-            <li>Relatório mensal e reunião de ajuste</li>
-          </ul>
+        </div>
+        <div class="plan main">
+          <span class="tag">Recomendado</span>
+          <h3>Advocacia + Personal</h3>
+          <p class="muted">Os dois perfis, com o mesmo escopo em cada um. O personal com anúncios para brasileiros da sua região.</p>
+          <p class="old">R$ 5.000 separados</p>
+          <p class="price">R$ 4.000 <small>/mês</small></p>
+          <p class="deal">Fechando 3 meses: <b>R$ 3.750/mês</b></p>
         </div>
       </div>
       <p class="muted" style="margin-top:14px">Sobre a cobrança em dólar da plataforma: vamos avaliar juntos, na chamada, a configuração da sua conta de anúncios.</p>
