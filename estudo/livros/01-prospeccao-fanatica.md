@@ -9,7 +9,7 @@ Vias que usam este livro: **Prospecção** (principal), **Objeções** (objeçõ
 1. **Pipeline vazio é o problema número 1.** Quem para de prospectar quando está cheio de trabalho cria o "mês vazio" de daqui a 60 a 90 dias.
 2. **Regra dos 30 dias.** O que você prospecta nos próximos 30 dias aparece em resultado nos 90 seguintes. Pular uma semana custa caro depois.
 3. **Lei da reposição.** Todo cliente que sai ou fecha precisa ser reposto. Saiba quantos contatos novos por semana mantêm o pipeline cheio.
-4. **Horas de ouro.** As melhores horas do dia são para atividades de venda (prospectar, conversar, propor). Tarefas administrativas vão para fora delas.
+4. **Horas de ouro.** As horas em que os clientes estão disponíveis são só para prospectar e conversar com clientes. O livro também fala de "horas de platina", para reuniões e para avançar negócios. Tarefas administrativas ficam fora dessas horas.
 5. **Bloco de prospecção.** Prospectar em blocos fixos e curtos, sem interrupção, rende muito mais que mensagens soltas ao longo do dia.
 6. **Pirâmide de prospecção.** Começar sempre pelos contatos de maior potencial e mais qualificados, e só depois descer para os demais.
 7. **Prospecção equilibrada.** O livro defende combinar vários canais (telefone, e-mail, social, presencial, indicação). *Na MARTT: começamos com um canal só (DM no Instagram) e só depois somamos outro.*

@@ -17,11 +17,11 @@ Vias que usam este livro: **Objeções** (principal), **Prospecção**, **Conver
    - **No compromisso:** quando se pede um próximo passo ("vou pensar", "manda por e-mail").
    - **Na decisão:** preço, momento, confiança, quem decide.
 5. **Prevenir é a melhor resposta.** Boa qualificação, boa investigação e pequenos compromissos ao longo da conversa reduzem as objeções finais.
-6. **Roteiro para objeção na abordagem:**
+6. **Roteiro de 3 passos para objeção na abordagem** (no livro: *ledge, disrupt, ask*; alguns resumos chamam o primeiro passo de *anchor*):
    1. **Amortecer:** reconhecer o que a pessoa disse, sem discutir ("faz sentido...").
    2. **Quebrar a expectativa:** dizer algo que ela não espera de um vendedor.
    3. **Pedir de novo:** um pedido menor ou mais claro.
-7. **Roteiro para objeção de compromisso ou decisão:**
+7. **Roteiro para objeção de compromisso ou decisão.** O livro tem um roteiro de 3 passos para os pequenos compromissos e um de 5 passos para o compromisso de compra. Esta é uma versão simplificada para a MARTT:
    1. **Amortecer:** mostrar que ouviu.
    2. **Esclarecer:** perguntar para entender a objeção real (muitas vezes não é a primeira que aparece).
    3. **Responder ou reduzir:** tratar a preocupação real, com prova ou com um passo menor.
