@@ -6,9 +6,9 @@ description: Via de Conversa de Venda da MARTT. Use quando o usuário pedir para
 # Via de Conversa de Venda · padrão MARTT
 
 Base de estudo:
-- `estudo/livros/02-spin-selling.md`: fases, perguntas SPIN, necessidades explícitas, avanço
-- `estudo/livros/03-como-fazer-amigos.md`: abertura, escuta, deixar a ideia ser do cliente
-- `estudo/livros/04-objecoes.md`: objeções que aparecerem na conversa
+- `prospeccao/estudo/livros/02-spin-selling.md`: fases, perguntas SPIN, necessidades explícitas, avanço
+- `prospeccao/estudo/livros/03-como-fazer-amigos.md`: abertura, escuta, deixar a ideia ser do cliente
+- `prospeccao/estudo/livros/04-objecoes.md`: objeções que aparecerem na conversa
 
 ## Preparar uma conversa
 

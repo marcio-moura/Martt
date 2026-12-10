@@ -14,14 +14,14 @@ No WhatsApp (ver a seção "Canal atual: WhatsApp" do processo):
 - 10 mensagens novas por dia no começo, uma por vez, sem lista de transmissão nem link. Quem pedir para parar sai da lista na hora.
 - Nunca prometer resultado (seguidores, vendas).
 
-Processo oficial: doc "Processo de prospecção MARTT" (https://claude.ai/artifact/9JunehJBJZKAc1tiag3riN). Ele é a referência; esta skill o resume. Se o usuário mudar o processo no doc, ler o doc antes de seguir esta skill.
+Processo oficial: `prospeccao/processo.md` (versão no repositório) e o doc "Processo de prospecção MARTT" (https://claude.ai/artifact/9JunehJBJZKAc1tiag3riN). Esta skill os resume; em caso de diferença, vale o processo. Mensagens prontas: `prospeccao/mensagens.md`. Campos e etapas do registro: `prospeccao/crm/README.md`. Listas de contatos: `prospeccao/listas/` (fora do git; nunca commitar telefones). Toda decisão nova vai para `prospeccao/decisoes.md`.
 
 Fluxo: lista → aquecimento (dia 0) → primeira DM (dia 1) → resposta (sim, objeção ou nada) → Raio-X (até 3 dias úteis) → convite com 2 horários → conversa de 30 min (via `conversa-de-venda`). Sem resposta: toque no dia 4, último toque no dia 8, geladeira por 60 dias. Objeção: um novo pedido; segundo "não" claro, geladeira.
 
 Base de estudo (ler a ficha quando precisar do detalhe):
-- `estudo/livros/01-prospeccao-fanatica.md`: rotina, pirâmide, estrutura em 5 passos, números
-- `estudo/livros/04-objecoes.md`: objeções na abordagem
-- `estudo/livros/03-como-fazer-amigos.md`: tom de toda mensagem
+- `prospeccao/estudo/livros/01-prospeccao-fanatica.md`: rotina, pirâmide, estrutura em 5 passos, números
+- `prospeccao/estudo/livros/04-objecoes.md`: objeções na abordagem
+- `prospeccao/estudo/livros/03-como-fazer-amigos.md`: tom de toda mensagem
 
 ## Metas do canal
 

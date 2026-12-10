@@ -6,10 +6,10 @@ description: Via de Objeções da MARTT. Use quando o usuário colar ou contar u
 # Via de Objeções · padrão MARTT
 
 Base de estudo:
-- `estudo/livros/04-objecoes.md`: tipos, roteiros e o banco de objeções da MARTT
-- `estudo/livros/06-como-chegar-ao-sim.md`: preço e desconto (interesses, opções, critérios, MAPAN)
-- `estudo/livros/02-spin-selling.md`: prevenção (a objeção veio de apresentar cedo demais?)
-- `estudo/livros/03-como-fazer-amigos.md`: nunca discutir, nunca dizer "você está errado"
+- `prospeccao/estudo/livros/04-objecoes.md`: tipos, roteiros e o banco de objeções da MARTT
+- `prospeccao/estudo/livros/06-como-chegar-ao-sim.md`: preço e desconto (interesses, opções, critérios, MAPAN)
+- `prospeccao/estudo/livros/02-spin-selling.md`: prevenção (a objeção veio de apresentar cedo demais?)
+- `prospeccao/estudo/livros/03-como-fazer-amigos.md`: nunca discutir, nunca dizer "você está errado"
 
 ## Passo a passo
 

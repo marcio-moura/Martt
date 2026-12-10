@@ -6,10 +6,10 @@ description: Via de Proposta e Negociação da MARTT. Use quando o usuário pedi
 # Via de Proposta e Negociação · padrão MARTT
 
 Base de estudo:
-- `estudo/livros/06-como-chegar-ao-sim.md`: interesses, opções, critérios, MAPAN, folha de preparação
-- `estudo/livros/05-negociacao-ertel-gordon.md`: o acordo tem que funcionar depois; preparar os dois lados
-- `estudo/livros/02-spin-selling.md`: benefícios ligados a necessidades explícitas
-- `estudo/livros/03-como-fazer-amigos.md`: deixar a ideia ser do cliente
+- `prospeccao/estudo/livros/06-como-chegar-ao-sim.md`: interesses, opções, critérios, MAPAN, folha de preparação
+- `prospeccao/estudo/livros/05-negociacao-ertel-gordon.md`: o acordo tem que funcionar depois; preparar os dois lados
+- `prospeccao/estudo/livros/02-spin-selling.md`: benefícios ligados a necessidades explícitas
+- `prospeccao/estudo/livros/03-como-fazer-amigos.md`: deixar a ideia ser do cliente
 
 ## Oferta de referência
 

@@ -1,2 +1,3 @@
 .site
-levantamento/
+prospeccao/listas/*
+!prospeccao/listas/README.md
