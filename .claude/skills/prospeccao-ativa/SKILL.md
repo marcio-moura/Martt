@@ -1,11 +1,18 @@
 ---
 name: prospeccao-ativa
-description: Via de Prospecção da MARTT (DM no Instagram). Use quando o usuário pedir para montar a lista da semana, escrever ou revisar DMs de abordagem, responder alguém que respondeu uma DM, organizar o bloco diário de prospecção ou ler os números da prospecção. Aplica Prospecção Fanática (Jeb Blount), Objeções (Jeb Blount) e Como Fazer Amigos (Dale Carnegie).
+description: Via de Prospecção da MARTT (WhatsApp agora; DM no Instagram depois). Use quando o usuário pedir para levantar contatos de possíveis clientes, o usuário pedir para montar a lista da semana, escrever ou revisar DMs de abordagem, responder alguém que respondeu uma DM, organizar o bloco diário de prospecção ou ler os números da prospecção. Aplica Prospecção Fanática (Jeb Blount), Objeções (Jeb Blount) e Como Fazer Amigos (Dale Carnegie).
 ---
 
 # Via de Prospecção · padrão MARTT
 
-Canal único por enquanto: **DM no Instagram**. Não sugerir outro canal até a revisão de 15/01/2027, salvo se o usuário pedir.
+Canal único por enquanto: **WhatsApp**, até o Instagram da MARTT estar pronto. Depois, DM no Instagram. Não sugerir outro canal, salvo se o usuário pedir.
+
+No WhatsApp (ver a seção "Canal atual: WhatsApp" do processo):
+- Contatos: Google Maps é a fonte principal; depois o Instagram do negócio (link na bio), iFood para comida, Doctoralia para saúde e o site. Só números comerciais publicados pelo próprio negócio; nunca listas compradas ou números pessoais.
+- Aquecimento vira pesquisa de 2 min (posts e avaliações no Google) para achar a observação.
+- Primeira mensagem: quem é, de onde é, como achou o negócio, elogio específico, e pedido de permissão para mandar o Raio-X.
+- 10 mensagens novas por dia no começo, uma por vez, sem lista de transmissão nem link. Quem pedir para parar sai da lista na hora.
+- Nunca prometer resultado (seguidores, vendas).
 
 Processo oficial: doc "Processo de prospecção MARTT" (https://claude.ai/artifact/9JunehJBJZKAc1tiag3riN). Ele é a referência; esta skill o resume. Se o usuário mudar o processo no doc, ler o doc antes de seguir esta skill.
 
