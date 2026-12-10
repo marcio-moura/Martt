@@ -113,6 +113,14 @@
   #notes b{color:var(--sage);font-family:'Plus Jakarta Sans'}
   body.notes #notes{display:block}
   #help{position:fixed;left:18px;bottom:12px;color:#6d6b63;font:600 12px Manrope}
+  #menu{position:fixed;inset:0;background:rgba(20,20,18,.94);display:none;align-items:center;justify-content:center;z-index:9}
+  body.menu #menu{display:flex}
+  #menu ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 28px;max-width:980px;width:90%;counter-reset:m}
+  #menu li{counter-increment:m;color:#e8e3d8;font:600 18px Manrope;padding:12px 16px;border:1.5px solid #3a3b38;cursor:pointer;display:flex;gap:14px}
+  #menu li::before{content:counter(m,decimal-leading-zero);color:var(--sage);font-family:'Plus Jakarta Sans';font-weight:800}
+  #menu li:hover,#menu li.cur{background:var(--sage-dark);border-color:var(--sage-dark)}
+  #menu h4{position:absolute;top:36px;left:0;right:0;text-align:center;color:#8d8b82;font:600 13px Manrope;letter-spacing:.1em;text-transform:uppercase}
+  #menuBtn{position:fixed;right:18px;top:14px;background:rgba(36,37,34,.75);color:#e8e3d8;border:0;font:600 13px Manrope;padding:8px 14px;cursor:pointer;z-index:8}
 </style>
 </head>
 <body>
@@ -314,8 +322,10 @@
 
 <div id="bar"></div>
 <div id="count"></div>
-<div id="help">→ avançar · ← voltar · N notas · F tela cheia</div>
+<div id="help">→ avançar · ← voltar · M telas · N notas · F tela cheia</div>
 <div id="notes"></div>
+<button id="menuBtn" type="button">Telas (M)</button>
+<div id="menu"><h4>Ir para a tela</h4><ol id="menuList"></ol></div>
 
 <script>
   const slides=[...document.querySelectorAll('.slide')];
@@ -331,8 +341,16 @@
     document.getElementById('notes').innerHTML='<b>Notas · tela '+(s+1)+'</b><br>'+n;
     history.replaceState(null,'','#'+(s+1));
   }
-  function next(){if(k<steps(s).length){k++;steps(s)[k-1].classList.add('show')}else if(s<slides.length-1){s++;k=0;render()}}
-  function prev(){if(k>0){k--;steps(s)[k].classList.remove('show')}else if(s>0){s--;k=steps(s).length;render()}}
+  const titles=['Abertura','O que você me contou','O problema não foi o anúncio','Diagnóstico','Perfis da Martt','Case: Dra. Mariana','Case: Clínica Muni','Case: Jordana Marques','Case: Marden','Método Martt','Três pautas pra começar','O que você recebe','Investimento','Primeiro mês'];
+  const ml=document.getElementById('menuList');
+  titles.forEach((t,i)=>{const li=document.createElement('li');li.textContent=t;li.onclick=e=>{e.stopPropagation();go(i)};ml.appendChild(li)});
+  function go(i){s=i;k=0;render();document.body.classList.remove('menu')}
+  function toggleMenu(){document.body.classList.toggle('menu');[...ml.children].forEach((li,i)=>li.classList.toggle('cur',i===s))}
+  document.getElementById('menuBtn').onclick=e=>{e.stopPropagation();toggleMenu()};
+  document.getElementById('menu').onclick=e=>{e.stopPropagation();document.body.classList.remove('menu')};
+  addEventListener('keydown',e=>{if(e.key==='m'||e.key==='M')toggleMenu();else if(e.key==='Escape')document.body.classList.remove('menu')},true);
+  function next(){if(document.body.classList.contains('menu'))return;if(k<steps(s).length){k++;steps(s)[k-1].classList.add('show')}else if(s<slides.length-1){s++;k=0;render()}}
+  function prev(){if(document.body.classList.contains('menu'))return;if(k>0){k--;steps(s)[k].classList.remove('show')}else if(s>0){s--;k=steps(s).length;render()}}
   addEventListener('keydown',e=>{
     if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();next()}
     else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();prev()}
