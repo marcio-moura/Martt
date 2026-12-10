@@ -2,7 +2,7 @@
 
 Tudo o que a MARTT definiu sobre como conseguir clientes novos: a estratégia, o processo, as mensagens, o estudo dos livros e as listas de contatos. A pasta já está organizada para virar um CRM.
 
-Situação em 10/12/2026: canal **WhatsApp** (até o Instagram da MARTT estar pronto), nicho **nutricionistas de MT e MS com até 10 mil seguidores**, 94 contatos levantados.
+Situação em 10/12/2026: canal **WhatsApp** (até o Instagram da MARTT estar pronto), nicho **nutricionistas de MT e MS com até 10 mil seguidores**, 162 contatos levantados em 26 cidades (42 com celular). Para começar uma conversa nova, use [CONTEXTO.md](CONTEXTO.md).
 
 ## O que tem aqui
 
