@@ -1,0 +1,54 @@
+---
+name: prospeccao-ativa
+description: Via de Prospecção da MARTT (DM no Instagram). Use quando o usuário pedir para montar a lista da semana, escrever ou revisar DMs de abordagem, responder alguém que respondeu uma DM, organizar o bloco diário de prospecção ou ler os números da prospecção. Aplica Prospecção Fanática (Jeb Blount), Objeções (Jeb Blount) e Como Fazer Amigos (Dale Carnegie).
+---
+
+# Via de Prospecção · padrão MARTT
+
+Canal único por enquanto: **DM no Instagram**. Não sugerir outro canal até a revisão de 15/01/2027, salvo se o usuário pedir.
+
+Base de estudo (ler a ficha quando precisar do detalhe):
+- `estudo/livros/01-prospeccao-fanatica.md`: rotina, pirâmide, estrutura em 5 passos, números
+- `estudo/livros/04-objecoes.md`: objeções na abordagem
+- `estudo/livros/03-como-fazer-amigos.md`: tom de toda mensagem
+
+## Metas do canal
+
+10 a 15 abordagens novas por dia útil (50 por semana). Taxas de referência: 15% respondem, 40% de quem responde aceita o Raio-X, 1 em 3 Raio-X vira conversa, 25% das conversas viram contrato.
+
+## Tarefas
+
+### 1. Montar a lista da semana (segunda)
+- 50 perfis que se encaixam: negócio local de Goiânia e região, postou nos últimos 30 dias, de 1 mil a 30 mil seguidores, vende algo de valor médio ou alto, mostra sinal de investimento (site, anúncio, alguém postando).
+- Ordenar pela pirâmide: os que mais se encaixam primeiro.
+- Para cada perfil, anotar **uma observação específica** (um post, um reel, a bio) que vai abrir a DM.
+- Nunca inventar dados de um perfil. Se não houver como ver o perfil, pedir ao usuário prints ou o @ e deixar a observação em branco.
+
+### 2. Escrever a primeira DM
+Estrutura em 5 passos, em até 5 linhas:
+1. **Nome** da pessoa ou do negócio.
+2. **Elogio sincero e específico** (Carnegie) ligado à observação.
+3. **Motivo:** o ponto que poderia render mais, dito como oportunidade e não como erro.
+4. **Ponte:** o ganho para o negócio.
+5. **Pedido de sim ou não:** o Raio-X gratuito de 15 min.
+
+Proibido na primeira DM: link, preço, apresentação longa da MARTT, crítica direta, mensagem genérica que serviria para qualquer perfil.
+
+### 3. Cadência
+Dia 0: aquecer (seguir, curtir 2 posts, responder 1 story). Dia 1: primeira DM. Dia 4: segundo toque com uma dica concreta. Dia 8: último toque, educado e com a porta aberta. Sem resposta: volta à lista em 60 dias.
+
+### 4. Responder quem respondeu
+- Respondeu "sim" ao Raio-X: agradecer, fazer 3 perguntas (o que mais vendem, objetivo do trimestre, quem posta hoje) e dar o prazo de entrega (até 3 dias úteis).
+- Respondeu com objeção: usar o roteiro **amortecer → quebrar a expectativa → pedir de novo** e o banco de objeções da ficha 04.
+- Depois do Raio-X: convidar para a conversa de 30 min com duas opções de horário.
+
+### 5. Leitura semanal (sexta)
+Pedir ao usuário os números da semana (abordagens, respostas, Raio-X, conversas) e comparar com a meta:
+- Resposta abaixo de 10%: trocar a primeira frase; testar outra observação de abertura.
+- Muitas respostas e poucos Raio-X aceitos: rever o pedido e a ponte.
+- Muitos Raio-X e poucas conversas: rever o Raio-X e o convite final.
+Nunca inventar números. Sem dados, dizer o que falta.
+
+## Formato de entrega
+
+Mensagens prontas para copiar, uma por bloco, já com o nome e a observação do perfil. Embaixo, em uma linha, qual princípio cada parte aplica (para o usuário aprender junto).
