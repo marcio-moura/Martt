@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposta Martt Co. para Stephanie</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F8F7F2;--ink:#242522;--sand:#E8E3D8;--muted:#8D8B82;--soft:#4a4a45;--sage:#8FB5A3;--sage-dark:#6F9885}
+  @page{size:420px 860px;margin:0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Manrope',sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pg{width:420px;height:860px;padding:44px 30px 30px;background:var(--bg);position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column}
+  .pg.sand{background:var(--sand)}
+  .pg.dark{background:var(--ink);color:var(--bg)}
+  .brand{font-family:'Plus Jakarta Sans';font-weight:800;font-size:14px;display:flex;align-items:center;gap:8px;margin-bottom:34px}
+  .brand i{width:22px;height:7px;background:var(--sage-dark);display:inline-block}
+  .dark .brand i{background:var(--sage)}
+  .num{position:absolute;right:30px;top:46px;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.06em}
+  .eyebrow{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);display:flex;align-items:center;gap:8px;margin-bottom:12px}
+  .eyebrow i{width:16px;height:5px;background:var(--sage);display:inline-block}
+  h1,h2,h3,.big{font-family:'Plus Jakarta Sans';letter-spacing:-.02em}
+  h1{font-weight:800;font-size:40px;line-height:1.08}
+  h2{font-weight:800;font-size:28px;line-height:1.12;margin-bottom:18px}
+  h1 em,h2 em{font-style:normal;color:var(--sage-dark)}
+  .dark h1 em,.dark h2 em{color:var(--sage)}
+  h3{font-weight:700;font-size:16px;line-height:1.25}
+  p{font-size:14.5px;line-height:1.55;color:var(--soft)}
+  .dark p{color:#cfcdc4}
+  p+p{margin-top:10px}
+  .muted{color:var(--muted)!important;font-size:12px!important}
+
+  .card{background:#fff;padding:14px 16px;margin-bottom:10px}
+  .sand .card{background:var(--bg)}
+  .card h3{margin-bottom:3px}
+  .card p{font-size:13.5px;line-height:1.45}
+  .quote{margin-top:auto;font-family:'Plus Jakarta Sans';font-weight:700;font-size:19px;line-height:1.3;padding-left:14px;border-left:5px solid var(--sage)}
+
+  .flow{display:grid;gap:7px}
+  .flow div{display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:baseline;background:#fff;padding:10px 12px}
+  .flow div.you{background:var(--ink);color:var(--bg)}
+  .flow small{font-family:'Plus Jakarta Sans';font-weight:800;color:var(--sage-dark);font-size:12px}
+  .flow .you small{color:var(--sage)}
+  .flow b{font-family:'Plus Jakarta Sans';font-size:14px;display:block}
+  .flow span{font-size:12.5px;color:var(--soft);line-height:1.35}
+  .flow .you span{color:#cfcdc4}
+  .flow em{font-style:normal;font-size:9.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+  .flow .you em{color:var(--sage)}
+
+  .case{display:grid;grid-template-columns:132px 1fr;gap:12px;align-items:center;margin-bottom:14px}
+  .case img{width:132px;height:82px;object-fit:cover;object-position:top}
+  .case h3{font-size:15px}
+  .case p{font-size:12.5px;line-height:1.4;margin-top:3px}
+
+  .del{display:grid;gap:9px}
+  .del div{background:#fff;padding:11px 14px}
+  .del b{font-family:'Plus Jakarta Sans';font-size:14.5px;display:block;margin-bottom:2px}
+  .del span{font-size:12.5px;color:var(--soft);line-height:1.4;display:block}
+
+  .plan{background:#fff;padding:18px 18px;margin-bottom:12px}
+  .plan.main{border:2.5px solid var(--sage-dark)}
+  .tag{display:inline-block;background:var(--sage-dark);color:#fff;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;margin-bottom:8px}
+  .plan h3{font-size:18px}
+  .plan .d{font-size:12.5px;color:var(--muted)}
+  .plan .v{font-family:'Plus Jakarta Sans';font-weight:800;font-size:36px;letter-spacing:-.02em;margin-top:8px}
+  .plan .v small{font-size:14px;color:var(--muted)}
+  .plan .old{font-size:13px;color:var(--muted);text-decoration:line-through;margin-top:8px}
+  .plan .old+.v{margin-top:0}
+  .plan .deal{margin-top:10px;padding-top:10px;border-top:1.5px solid var(--sand);font-size:13.5px}
+  .plan .deal b{color:var(--sage-dark);font-family:'Plus Jakarta Sans'}
+
+  .weeks div{display:grid;grid-template-columns:82px 1fr;padding:11px 0;border-bottom:1px solid #3a3b38;font-size:14px}
+  .weeks b{font-family:'Plus Jakarta Sans';color:var(--sage)}
+  .cta{margin-top:auto;background:var(--sage-dark);color:#fff;padding:18px}
+  .cta h3{font-size:18px;margin-bottom:6px}
+  .cta p{color:#eef3f0;font-size:13.5px}
+  .foot{margin-top:14px;font-size:11px;color:#8d8b82}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="pg dark">
+  <div class="brand"><i></i>Martt Co.</div>
+  <p class="eyebrow" style="margin-top:120px"><i></i>Proposta para Stephanie</p>
+  <h1>Você já achou o que funciona. <em>Falta estrutura pra repetir.</em></h1>
+  <p style="margin-top:22px;font-size:15.5px">Conteúdo e tráfego pago para a advocacia cível e do consumidor, e para o seu perfil de personal trainer.</p>
+  <p class="muted" style="margin-top:auto">Dezembro de 2026 · Proposta válida por 15 dias</p>
+</section>
+
+<!-- 2 -->
+<section class="pg sand">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">01</span>
+  <p class="eyebrow"><i></i>O que você me contou</p>
+  <h2>Três pontos que guiam esta proposta</h2>
+  <div class="card"><h3>O vídeo educativo funcionou</h3><p>Um vídeo simples, gravado caminhando, explicando a demanda e impulsionado por você mesma. Foi o que mais trouxe resultado.</p></div>
+  <div class="card"><h3>Chegaram muitos contatos desqualificados</h3><p>Gente aleatória ou que só queria tirar dúvida, sem relação com o que o anúncio oferecia.</p></div>
+  <div class="card"><h3>O custo subiu, e agora é em dólar</h3><p>Os anúncios ficaram caros e a cobrança passou a ser em dólar, enquanto seus honorários são em real.</p></div>
+  <p class="quote">O problema não foi o anúncio. Faltou um processo para transformar o vídeo que deu certo em algo que se repete todo mês.</p>
+</section>
+
+<!-- 3 -->
+<section class="pg">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">02</span>
+  <p class="eyebrow"><i></i>Diagnóstico</p>
+  <h2>Conteúdo filtra. <em>Anúncio leva longe.</em></h2>
+  <div class="card"><h3>O vídeo faz o filtro</h3><p>Quando ele explica um problema concreto (voo cancelado, cobrança indevida, nome negativado), quem chega até você já tem o problema e já entendeu do que se trata.</p></div>
+  <p style="text-align:center;font-family:'Plus Jakarta Sans';font-weight:800;font-size:24px;color:var(--sage-dark);margin:2px 0 8px">↓</p>
+  <div class="card"><h3>O anúncio amplia</h3><p>Coloca esse vídeo na frente dos brasileiros certos. Com o filtro feito pelo conteúdo, cada real rende mais e a verba pode ser menor.</p></div>
+  <p style="margin-top:16px">Por isso a Martt trabalha conteúdo e tráfego juntos, e não separados.</p>
+  <p class="muted" style="margin-top:auto">Tudo dentro do Provimento 205/2021 da OAB: conteúdo informativo, sem promessa de resultado e sem captação direta.</p>
+</section>
+
+<!-- 4 -->
+<section class="pg sand">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">03</span>
+  <p class="eyebrow"><i></i>O Método Martt</p>
+  <h2>Do assunto ao cliente, <em>em sete etapas</em></h2>
+  <div class="flow">
+    <div><small>01</small><span><b>Ideação</b>Dúvidas e casos do escritório viram pautas.</span><em>Martt</em></div>
+    <div><small>02</small><span><b>Roteiro</b>Gancho e assunto pensados pro seu público.</span><em>Você aprova</em></div>
+    <div class="you"><small>03</small><span><b>Gravação</b>No celular, onde estiver, seguindo o roteiro.</span><em>Você</em></div>
+    <div><small>04</small><span><b>Finalização</b>Gancho e legenda na tela, carrossel e artes.</span><em>Martt</em></div>
+    <div><small>05</small><span><b>Decupagem</b>Novos assuntos a partir do que você gravou.</span><em>Martt</em></div>
+    <div><small>06</small><span><b>Anúncio</b>O que engaja vira anúncio, pros brasileiros certos.</span><em>Martt</em></div>
+    <div><small>07</small><span><b>Análise</b>Custo por contato e qualidade de quem chegou.</span><em>Martt</em></div>
+  </div>
+  <p style="margin-top:auto;font-weight:600;color:var(--sage-dark)">Você aprova os roteiros e grava. O resto fica com a gente, tudo online.</p>
+</section>
+
+<!-- 5 -->
+<section class="pg">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">04</span>
+  <p class="eyebrow"><i></i>Quem já passou pela Martt</p>
+  <h2>Perfis parecidos com o seu</h2>
+  <div class="case"><img src="mariana.jpg" alt="Vídeos da Dra. Mariana"><div><h3>Dra. Mariana · Médica</h3><p>Profissão regulada pelo CRM, com regras parecidas com as da OAB. Gancho em texto na tela e ela no centro dos vídeos.</p></div></div>
+  <div class="case"><img src="muni.jpg" alt="Vídeos da Clínica Muni"><div><h3>Clínica Muni · Saúde</h3><p>"Rotavírus é só uma diarreia?" Pergunta comum respondida em vídeo: o mesmo formato que deu certo pra você.</p></div></div>
+  <div class="case"><img src="jordana.jpg" alt="Carrosséis da arquiteta Jordana Marques"><div><h3>Jordana Marques · Arquiteta</h3><p>Carrossel com fotos dela, bastidor e opinião. Cria proximidade com quem acompanha.</p></div></div>
+  <p class="muted" style="margin-top:auto">Também atendemos gestão pública, confeitaria, leilões e agronegócio.</p>
+</section>
+
+<!-- 6 -->
+<section class="pg sand">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">05</span>
+  <p class="eyebrow"><i></i>Pra começar</p>
+  <h2>Três pautas que eu gravaria primeiro</h2>
+  <div class="card"><h3>"Seu voo foi cancelado. Você sabe o que pode pedir?"</h3><p>Pergunta que todo brasileiro que viaja já fez.</p></div>
+  <div class="card"><h3>"Morando fora e com o nome negativado no Brasil?"</h3><p>Fala direto com quem está nos EUA e tem pendência aqui.</p></div>
+  <div class="card"><h3>"Cobrança que você não reconhece no cartão: o que fazer"</h3><p>Problema comum, educativo e fácil de entender.</p></div>
+  <p style="margin-top:auto">São pautas informativas: explicam o direito, sem prometer resultado.</p>
+</section>
+
+<!-- 7 -->
+<section class="pg">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">06</span>
+  <p class="eyebrow"><i></i>Entregáveis · por perfil, todo mês</p>
+  <h2>O que você recebe</h2>
+  <div class="del">
+    <div><b>Direção geral</b><span>Estratégia, posicionamento e direção do feed e dos stories: o que postar, quando e como.</span></div>
+    <div><b>12 roteiros por mês</b><span>Com gancho e assunto pensados pro seu público. Você grava no celular, seguindo o roteiro.</span></div>
+    <div><b>Gancho e legenda na tela</b><span>Colocamos o texto nos seus vídeos, pra prender quem está rolando o feed.</span></div>
+    <div><b>1 carrossel por semana</b><span>Com suas fotos, pra criar proximidade com o público.</span></div>
+    <div><b>Artes avulsas</b><span>Quando precisar, pra campanha ou informativo (até 4 por semana).</span></div>
+    <div><b>Tráfego pago</b><span>Gestão das campanhas no Instagram e no Facebook, com segmentação para brasileiros.</span></div>
+  </div>
+  <p class="muted" style="margin-top:auto">Tudo online. No pacote com o personal, a mesma entrega vale para os dois perfis.</p>
+</section>
+
+<!-- 8 -->
+<section class="pg sand">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">07</span>
+  <p class="eyebrow"><i></i>Investimento · em real</p>
+  <h2>Duas formas de começar</h2>
+  <div class="plan"><h3>Advocacia</h3><p class="d">O perfil do escritório, com todos os entregáveis.</p><div class="v">R$ 2.500 <small>/mês</small></div></div>
+  <div class="plan main"><span class="tag">Recomendado</span><h3>Advocacia + Personal</h3><p class="d">Os dois perfis, com a mesma entrega em cada um.</p>
+    <div class="old">R$ 5.000 separados</div><div class="v">R$ 4.000 <small>/mês</small></div>
+    <div class="deal">Fechando 3 meses: <b>R$ 3.750/mês</b>, em cobrança mensal recorrente.</div></div>
+  <p class="muted" style="margin-top:auto">A verba dos anúncios é paga direto à plataforma, e quem define o valor é você. A configuração da sua conta de anúncios, hoje cobrada em dólar, a gente avalia junto no início.</p>
+</section>
+
+<!-- 9 -->
+<section class="pg dark">
+  <div class="brand"><i></i>Martt Co.</div><span class="num">08</span>
+  <p class="eyebrow"><i></i>Próximo passo</p>
+  <h2>Começando agora, <em>o primeiro mês fica assim</em></h2>
+  <div class="weeks">
+    <div><b>Semana 1</b><span>Estratégia, pautas e os primeiros roteiros</span></div>
+    <div><b>Semana 2</b><span>Você grava, a gente finaliza e publica</span></div>
+    <div><b>Semana 3</b><span>Os vídeos que engajam viram anúncio</span></div>
+    <div><b>Semana 4</b><span>Primeira leitura dos números e ajustes</span></div>
+  </div>
+  <div class="cta"><h3>Vamos conversar 15 minutos?</h3><p>Te mostro na tela como ficaria o seu perfil e tiro qualquer dúvida. É só me responder aqui no WhatsApp com o melhor horário.</p></div>
+  <p class="foot">Martt Co. · Estrutura gera crescimento.</p>
+</section>
+
+</body>
+</html>
