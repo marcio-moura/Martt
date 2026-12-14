@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta comercial | Martt Co.</title>
+<meta name="description" content="Proposta de estrutura de conteúdo mensal da Martt Co.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F8F7F2; --ink:#242522; --sand:#E8E3D8; --muted:#8D8B82;
+    --sage:#8FB5A3; --sage-dark:#6F9885;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--bg);color:var(--ink);font-family:'Manrope',system-ui,sans-serif;font-weight:400;line-height:1.6;font-size:16px}
+  .wrap{max-width:720px;margin:0 auto;padding:0 22px}
+  header{padding:26px 0}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .brand{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;letter-spacing:-0.02em;font-size:19px;display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .brand i{display:inline-block;width:27px;height:9px;background:var(--sage-dark)}
+  .tag{font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+
+  .eyebrow{font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);display:flex;align-items:center;gap:10px}
+  .eyebrow i{display:inline-block;width:18px;height:6px;background:var(--sage)}
+  h1,h2,h3{font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:-0.02em}
+  h1{font-weight:800;font-size:clamp(34px,8vw,54px);line-height:1.08;margin:16px 0 18px}
+  h1 em{font-style:normal;color:var(--sage-dark)}
+  h2{font-weight:800;font-size:clamp(24px,5.5vw,32px);line-height:1.15;margin:12px 0 16px}
+  h3{font-weight:700;font-size:17px;line-height:1.3;margin-bottom:4px}
+  p + p{margin-top:12px}
+  .muted{color:var(--muted)}
+
+  section{padding:56px 0}
+  .hero{padding:32px 0 56px}
+  .sand{background:var(--sand)}
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+  .meta div{background:#fff;border:1.5px solid var(--sand);padding:14px 16px}
+  .meta b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+  .meta span{font-weight:600}
+
+  .list{display:grid;gap:10px;margin-top:6px}
+  .item{background:#fff;border:1.5px solid var(--sand);padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+  .sand .item{border-color:var(--bg)}
+  .item .q{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:22px;color:var(--sage-dark);min-width:44px;line-height:1.1}
+  .item p{font-size:15px;color:#4a4a45}
+
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+  .step{background:#fff;border:1.5px solid var(--sand);padding:16px 18px}
+  .step .n{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:12px;color:var(--sage-dark);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+  .step .n i{display:inline-block;width:14px;height:5px;background:var(--sage)}
+  .step p{font-size:14px;color:#4a4a45}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:560px){ .cols{grid-template-columns:1fr} }
+  .box{background:#fff;border:1.5px solid var(--sand);padding:18px 20px}
+  .box ul{list-style:none;margin-top:8px}
+  .box li{padding:6px 0 6px 22px;position:relative;font-size:15px}
+  .box li::before{content:"";position:absolute;left:0;top:15px;width:12px;height:5px;background:var(--sage)}
+  .box.out li::before{background:var(--muted)}
+
+  .price{background:var(--ink);color:var(--bg);padding:30px 26px;margin-top:8px}
+  .price .eyebrow{color:#c9c6bc}
+  .price .v{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(44px,11vw,64px);letter-spacing:-0.03em;line-height:1;margin:14px 0 6px}
+  .price .v small{font-size:20px;font-weight:700;color:var(--sage)}
+  .price p{color:#d8d5cc;font-size:15px}
+  table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}
+  td{padding:10px 0;border-top:1px solid #3c3d39;vertical-align:top}
+  td:first-child{color:#c9c6bc;width:44%;padding-right:12px}
+
+  .terms{list-style:none;counter-reset:t}
+  .terms li{counter-increment:t;padding:10px 0 10px 38px;position:relative;border-top:1.5px solid var(--sand);font-size:15px}
+  .terms li::before{content:counter(t,decimal-leading-zero);position:absolute;left:0;top:10px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--sage-dark);font-size:14px}
+
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:15px 22px;min-height:50px;border:1.5px solid var(--ink)}
+  .btn.primary{background:var(--ink);color:var(--bg)}
+  .btn.primary:hover{background:var(--sage-dark);border-color:var(--sage-dark)}
+  .btn.ghost{color:var(--ink)}
+  .btn.ghost:hover{background:var(--sage)}
+
+  .sign{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+  .sign div{border-top:1.5px solid var(--ink);padding-top:8px;font-size:13px;color:var(--muted)}
+
+  footer{padding:30px 0 44px;border-top:1.5px solid var(--sand);font-size:13px;color:var(--muted)}
+
+  [contenteditable]{outline:none;border-bottom:1.5px dashed var(--sage)}
+  @media print{
+    body{font-size:13px}
+    section,.hero{padding:26px 0}
+    .btns,.noprint{display:none}
+    .price{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .sand{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    [contenteditable]{border-bottom:none}
+    section{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><i></i>Martt Co.</a>
+    <span class="tag">Proposta comercial</span>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><i></i>Estrutura de conteúdo mensal</p>
+    <h1>Conteúdo com <em>estrutura</em>, todo mês, sem tirar você do negócio.</h1>
+    <p>Você conhece o seu negócio e vive ele todos os dias. A Martt Co. transforma isso em conteúdo organizado, gravado, editado e publicado, com um método que se repete toda semana e melhora a cada ciclo.</p>
+    <div class="meta">
+      <div><b>Para</b><span contenteditable="true">Nome do cliente</span></div>
+      <div><b>Data</b><span id="hoje">—</span></div>
+      <div><b>Validade</b><span>15 dias</span></div>
+    </div>
+    <p class="muted noprint" style="font-size:13px;margin-top:10px">Clique no nome do cliente para editar antes de enviar ou imprimir.</p>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <p class="eyebrow"><i></i>Divisão de papéis</p>
+    <h2>Cada um faz o que faz melhor.</h2>
+    <div class="cols">
+      <div class="box">
+        <h3>Você</h3>
+        <ul>
+          <li>Conhece o próprio negócio</li>
+          <li>Transmite o que sabe e vive</li>
+          <li>Participa da gravação e das aprovações</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Martt Co.</h3>
+        <ul>
+          <li>Pensa e estrutura</li>
+          <li>Direciona e produz</li>
+          <li>Organiza e acompanha</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow"><i></i>O que está incluso</p>
+    <h2>Entregas do mês.</h2>
+    <div class="list">
+      <div class="item"><span class="q">1</span><div><h3>Diagnóstico e estratégia</h3><p>Ficha do cliente (público, posicionamento, objetivo do mês) e uma reunião mensal de estratégia para definir o foco do próximo ciclo.</p></div></div>
+      <div class="item"><span class="q">1</span><div><h3>Gravação mensal com direção</h3><p>Uma diária de gravação de até 3 horas no seu espaço, com roteiro pronto, videomaker e direção no local. Você só fala do que sabe.</p></div></div>
+      <div class="item"><span class="q">8</span><div><h3>Reels editados</h3><p>Roteirizados, gravados e editados para o digital, com capa, legenda e agendamento.</p></div></div>
+      <div class="item"><span class="q">4</span><div><h3>Posts de feed</h3><p>Carrosséis ou artes estáticas com a identidade visual da marca, legenda e agendamento.</p></div></div>
+      <div class="item"><span class="q">4</span><div><h3>Semanas de stories roteirizados</h3><p>Roteiro semanal de stories com horários, o que mostrar e o que falar, mais artes de apoio.</p></div></div>
+      <div class="item"><span class="q">1</span><div><h3>Relatório mensal</h3><p>Resultados do mês e próximos passos, em uma página, com o que funcionou e o que ajustar.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <p class="eyebrow"><i></i>Método Martt</p>
+    <h2>Sete etapas, toda semana.</h2>
+    <div class="steps">
+      <div class="step"><p class="n"><i></i>01 · Ideação</p><p>Conhecimento, dúvidas e oportunidades viram ideias ligadas ao objetivo do mês.</p></div>
+      <div class="step"><p class="n"><i></i>02 · Roteirização</p><p>Cada ideia vira um roteiro simples e direto para gravar.</p></div>
+      <div class="step"><p class="n"><i></i>03 · Gravação</p><p>Você transmite o que sabe, sem precisar parar para criar conteúdo.</p></div>
+      <div class="step"><p class="n"><i></i>04 · Edição</p><p>A gravação vira conteúdo claro e adequado ao digital.</p></div>
+      <div class="step"><p class="n"><i></i>05 · Decupagem</p><p>Cortes, frases e novos assuntos para aproveitar ao máximo o material.</p></div>
+      <div class="step"><p class="n"><i></i>06 · Publicação</p><p>Conteúdo no ar, no canal e no formato certos.</p></div>
+      <div class="step"><p class="n"><i></i>07 · Análise</p><p>Respostas e números lidos para gerar o próximo ciclo de ideias.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow"><i></i>Escopo</p>
+    <h2>O que entra e o que fica de fora.</h2>
+    <div class="cols">
+      <div class="box">
+        <h3>Incluso</h3>
+        <ul>
+          <li>Gestão de 1 perfil no Instagram</li>
+          <li>Calendário editorial mensal</li>
+          <li>Roteiros, legendas e agendamento</li>
+          <li>Revisão da direção antes de tudo ir para você</li>
+          <li>Até 2 rodadas de ajuste por peça</li>
+          <li>Grupo de atendimento exclusivo</li>
+        </ul>
+      </div>
+      <div class="box out">
+        <h3>Não incluso</h3>
+        <ul>
+          <li>Verba de anúncios e gestão de tráfego pago</li>
+          <li>Gravações extras além da diária mensal</li>
+          <li>Deslocamento fora de Goiânia</li>
+          <li>Responder direct e comentários</li>
+          <li>Criação de identidade visual (logo)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted" style="font-size:14px;margin-top:14px">Itens fora do escopo podem ser contratados à parte, com orçamento próprio.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow"><i></i>Investimento</p>
+    <div class="price">
+      <p class="eyebrow">Plano mensal</p>
+      <p class="v">R$ 2.000<small> /mês</small></p>
+      <p>Tudo o que está listado nas entregas do mês, com o método completo da Martt Co.</p>
+      <table>
+        <tr><td>Pagamento</td><td>Pix ou boleto, todo dia 5</td></tr>
+        <tr><td>Primeiro pagamento</td><td>Na assinatura, para reservar a data da primeira gravação</td></tr>
+        <tr><td>Período mínimo</td><td>3 meses, tempo para o método gerar resultado</td></tr>
+        <tr><td>Início</td><td>Até 7 dias após a assinatura, com a reunião de diagnóstico</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <p class="eyebrow"><i></i>Condições</p>
+    <h2>Combinados.</h2>
+    <ol class="terms">
+      <li>Uma pessoa do seu lado aprova os conteúdos, com retorno em até 24 horas úteis.</li>
+      <li>A data da gravação é combinada com 7 dias de antecedência. Remarcar com menos de 48 horas conta como gravação feita.</li>
+      <li>Entregas não usadas no mês não acumulam para o mês seguinte.</li>
+      <li>Após o período mínimo, o contrato renova mês a mês e pode ser encerrado com aviso de 30 dias.</li>
+      <li>O material gravado e editado é seu. A Martt Co. pode usar trechos no portfólio, salvo pedido contrário.</li>
+      <li>Esta proposta vale por 15 dias a partir da data acima.</li>
+    </ol>
+
+    <div class="btns">
+      <a class="btn primary" href="https://wa.me/5562993037223?text=Ol%C3%A1!%20Quero%20fechar%20a%20proposta%20da%20Martt%20Co." target="_blank" rel="noopener">Aceitar proposta →</a>
+      <a class="btn ghost" href="/horarios/">Agendar uma conversa</a>
+      <a class="btn ghost" href="#" onclick="window.print();return false">Salvar em PDF</a>
+    </div>
+
+    <div class="sign">
+      <div>Martt Co.</div>
+      <div>Cliente</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Martt Co. · Estrutura gera crescimento. · Goiânia</div>
+</footer>
+
+<script>
+  document.getElementById('hoje').textContent =
+    new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
+</script>
+</body>
+</html>

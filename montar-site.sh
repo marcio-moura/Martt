@@ -6,6 +6,8 @@ rm -rf .site
 mkdir -p .site/horarios
 cp index.html .site/
 cp horarios/index.html .site/horarios/index.html
+mkdir -p .site/proposta
+cp proposta/index.html .site/proposta/index.html
 cp -r portfolio .site/portfolio
 cp -r portfolio-video .site/portfolio-video
 cp -r ecossistema/dist .site/ecossistema
