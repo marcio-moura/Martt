@@ -37,10 +37,6 @@
   section{padding:56px 0}
   .hero{padding:32px 0 56px}
   .sand{background:var(--sand)}
-  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
-  .meta div{background:#fff;border:1.5px solid var(--sand);padding:14px 16px}
-  .meta b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
-  .meta span{font-weight:600}
 
   .list{display:grid;gap:10px;margin-top:6px}
   .item{background:#fff;border:1.5px solid var(--sand);padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
@@ -95,7 +91,9 @@
     .price{-webkit-print-color-adjust:exact;print-color-adjust:exact}
     .sand{-webkit-print-color-adjust:exact;print-color-adjust:exact}
     [contenteditable]{border-bottom:none}
-    section{break-inside:avoid}
+    footer{display:none}
+    .item,.step,.box,.price,.terms li,.sign,.btns{break-inside:avoid}
+    h2,.eyebrow{break-after:avoid}
   }
 </style>
 </head>
@@ -113,12 +111,6 @@
     <p class="eyebrow"><i></i>Estrutura de conteúdo mensal</p>
     <h1>Conteúdo com <em>estrutura</em>, todo mês, sem tirar você do negócio.</h1>
     <p>Você conhece o seu negócio e vive ele todos os dias. A Martt Co. transforma isso em conteúdo organizado, gravado, editado e publicado, com um método que se repete toda semana e melhora a cada ciclo.</p>
-    <div class="meta">
-      <div><b>Para</b><span contenteditable="true">Nome do cliente</span></div>
-      <div><b>Data</b><span id="hoje">—</span></div>
-      <div><b>Validade</b><span>15 dias</span></div>
-    </div>
-    <p class="muted noprint" style="font-size:13px;margin-top:10px">Clique no nome do cliente para editar antes de enviar ou imprimir.</p>
   </div>
 </section>
 
@@ -236,7 +228,7 @@
       <li>Entregas não usadas no mês não acumulam para o mês seguinte.</li>
       <li>Após o período mínimo, o contrato renova mês a mês e pode ser encerrado com aviso de 30 dias.</li>
       <li>O material gravado e editado é seu. A Martt Co. pode usar trechos no portfólio, salvo pedido contrário.</li>
-      <li>Esta proposta vale por 15 dias a partir da data acima.</li>
+      <li>Esta proposta vale por 15 dias a partir do envio.</li>
     </ol>
 
     <div class="btns">
@@ -256,9 +248,5 @@
   <div class="wrap">Martt Co. · Estrutura gera crescimento. · Goiânia</div>
 </footer>
 
-<script>
-  document.getElementById('hoje').textContent =
-    new Date().toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
-</script>
 </body>
 </html>
